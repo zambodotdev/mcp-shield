@@ -6,7 +6,7 @@
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-Built by [Brennan Zambo](https://zambo.dev) — extracted from the production security layer protecting the [zambo.dev](https://zambo.dev) MCP server (153 tools, 37 on the default surface, handling thousands of requests per day).
+Built by [Brennan Zambo](https://zambo.dev) — extracted from the production security layer protecting the [zambo.dev](https://zambo.dev) MCP server (153 tools, handling thousands of requests per day).
 
 ---
 
