@@ -6,7 +6,7 @@
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-Built by [Brennan Zambo](https://zambo.dev) — extracted from the production security layer protecting the [zambo.dev](https://zambo.dev) MCP server (153 tools, handling thousands of requests per day).
+Built by [Brennan Zambo](https://zambo.dev), extracted from the production security layer protecting the [zambo.dev](https://zambo.dev) MCP server (153 tools, handling thousands of requests per day).
 
 ---
 
@@ -14,11 +14,11 @@ Built by [Brennan Zambo](https://zambo.dev) — extracted from the production se
 
 Every production MCP server gets hammered with prompt injections, abuse, runaway costs, and unauthorized tool calls. `mcp-shield` adds a security layer in one import:
 
-- **Prompt injection detection** — 156 patterns across 18 attack vectors (instruction override, DAN jailbreak, system prompt extraction, data exfiltration, template injection, and more)
-- **Rate limiting** — sliding window per client, per minute and per hour
-- **Budget enforcement** — hard cap on calls per session
-- **Tool allowlist/blocklist** — lock down exactly which tools are accessible
-- **Session tracking** — see exactly what every client is doing
+- **Prompt injection detection**: 156 patterns across 18 attack vectors (instruction override, DAN jailbreak, system prompt extraction, data exfiltration, template injection, and more)
+- **Rate limiting**: sliding window per client, per minute and per hour
+- **Budget enforcement**: hard cap on calls per session
+- **Tool allowlist/blocklist**: lock down exactly which tools are accessible
+- **Session tracking**: see exactly what every client is doing
 
 ---
 
@@ -194,10 +194,10 @@ interface ShieldOptions {
 
 ## Related
 
-- [zambo-prompt-shield](https://github.com/zambodotdev/zambo-prompt-shield) — standalone prompt injection detection
-- [mcp-pay](https://github.com/zambodotdev/mcp-pay) — x402 payment billing for MCP tools
-- [agent-ledger](https://github.com/zambodotdev/agent-ledger) — track every agent call and cost
-- [zambo.dev](https://zambo.dev) — 153 MCP tools all protected by mcp-shield in production
+- [zambo-prompt-shield](https://github.com/zambodotdev/zambo-prompt-shield), standalone prompt injection detection
+- [mcp-pay](https://github.com/zambodotdev/mcp-pay), x402 payment billing for MCP tools
+- [agent-ledger](https://github.com/zambodotdev/agent-ledger), track every agent call and cost
+- [zambo.dev](https://zambo.dev), 153 MCP tools all protected by mcp-shield in production
 
 ---
 
