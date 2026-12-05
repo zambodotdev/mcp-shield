@@ -1,5 +1,7 @@
 # mcp-shield
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 > Security middleware for MCP servers. Rate limiting, prompt injection detection, budget enforcement, tool sandboxing. The Helmet.js of MCP. Zero dependencies.
 
 [![npm version](https://img.shields.io/npm/v/mcp-shield.svg)](https://npmjs.com/package/mcp-shield)
