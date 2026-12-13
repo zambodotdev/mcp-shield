@@ -1,6 +1,6 @@
 # mcp-shield
 
-**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
 > Security middleware for MCP servers. Rate limiting, prompt injection detection, budget enforcement, tool sandboxing. The Helmet.js of MCP. Zero dependencies.
 
@@ -8,7 +8,7 @@
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 
-Built by [Brennan Zambo](https://zambo.dev), extracted from the production security layer protecting the [zambo.dev](https://zambo.dev) MCP server (153 tools, handling thousands of requests per day).
+Built by [Brennan Zambo](https://zambo.dev), extracted from the production security layer protecting the [zambo.dev](https://zambo.dev) MCP server (154 tools, handling thousands of requests per day).
 
 ---
 
@@ -199,7 +199,7 @@ interface ShieldOptions {
 - [zambo-prompt-shield](https://github.com/zambodotdev/zambo-prompt-shield), standalone prompt injection detection
 - [mcp-pay](https://github.com/zambodotdev/mcp-pay), x402 payment billing for MCP tools
 - [agent-ledger](https://github.com/zambodotdev/agent-ledger), track every agent call and cost
-- [zambo.dev](https://zambo.dev), 153 MCP tools all protected by mcp-shield in production
+- [zambo.dev](https://zambo.dev), 154 MCP tools all protected by mcp-shield in production
 
 ---
 
